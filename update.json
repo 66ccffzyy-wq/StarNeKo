@@ -1,0 +1,10 @@
+{
+    "versionCode":  1000000,
+    "versionName":  "0.1.0",
+    "publishedAt":  "2026-12-25",
+    "notes":  "StarNeKo v0.1.0 正式版：星穹紫金分层图标与主题、置顶状态通知与一键断开、星穹服务卡片、自定义分流规则覆写、双端适配、IP纯净度与远程更新。",
+    "fileName":  "StarNeKo-v0.1.0-unsigned.hap",
+    "size":  50308337,
+    "hapUrl":  "https://github.com/66ccffzyy-wq/StarNeKo/releases/download/v0.1.0/StarNeKo-v0.1.0-unsigned.hap",
+    "pageUrl":  "https://github.com/66ccffzyy-wq/StarNeKo/releases/tag/v0.1.0"
+}
