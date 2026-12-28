@@ -1,10 +1,10 @@
 {
-    "versionCode":  1000001,
-    "versionName":  "0.1.1",
-    "publishedAt":  "2026-12-28",
-    "notes":  "StarNeKo v0.1.1 全面视觉与体验升级：8套全画布色温主题与横向预览卡片（新增冰川流萤/OLED纯黑）、英雄电源钮星轨流光旋转环与点击涟漪、底部Dock液态水滴拉伸物理动效、IP纯净度动态环形评分仪表盘、AI/流媒体品牌色点胶囊与信号强度格、后台1秒实时网速通知与静默断开、熄屏防掉网优化及全屏星穹开屏。",
-    "fileName":  "StarNeKo-v0.1.1-unsigned.hap",
-    "size":  50357582,
-    "hapUrl":  "https://github.com/66ccffzyy-wq/StarNeKo/releases/download/v0.1.1/StarNeKo-v0.1.1-unsigned.hap",
-    "pageUrl":  "https://github.com/66ccffzyy-wq/StarNeKo/releases/tag/v0.1.1"
+    "versionCode": 1000001,
+    "versionName": "0.1.1",
+    "publishedAt": "2026-12-28",
+    "notes": "StarNeKo v0.1.1 全面视觉与体验升级：8套全画布色温主题与横向预览卡片（新增冰川流萤/OLED纯黑）、英雄电源钮星轨流光旋转环与点击涟漪、底部Dock液态水滴拉伸物理动效、IP纯净度动态环形评分仪表盘、AI/流媒体品牌色点胶囊与信号强度格、后台1秒实时网速通知与静默断开、熄屏防掉网优化、全屏星穹开屏，以及嵌套代理组递归测速与冷启动防重复重置修复。",
+    "fileName": "StarNeKo-v0.1.1-unsigned.hap",
+    "size": 50361050,
+    "hapUrl": "https://github.com/66ccffzyy-wq/StarNeKo/releases/download/v0.1.1/StarNeKo-v0.1.1-unsigned.hap",
+    "pageUrl": "https://github.com/66ccffzyy-wq/StarNeKo/releases/tag/v0.1.1"
 }
